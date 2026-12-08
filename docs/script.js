@@ -1,6 +1,6 @@
 (function(){
 var r=document.body.dataset.root||'',p=document.body.dataset.page||'';
-var items=[['index','Home','index.html'],['about','About Me','about.html'],['creative','Creative Work','creative.html'],['docs','Documentation','documentation.html'],['contact','Contact','contact.html']];
+var items=[['index','Home','index.html'],['about','About Me','about.html'],['docs','Documentation','documentation.html'],['contact','Contact','contact.html']];
 var nav=items.map(function(i){return '<a href="'+r+i[2]+'"'+(i[0]===p?' aria-current="page"':'')+'>'+i[1]+'</a>'}).join('');
 document.body.insertAdjacentHTML('afterbegin','<header><div class="bar"><a class="logo" href="'+r+'index.html" aria-label="Bigira Josue home">BJ</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main">'+nav+'</nav></div></header>');
 document.body.insertAdjacentHTML('beforeend','<footer>&copy; '+new Date().getFullYear()+' Bigira Josue &middot; Kigali, Rwanda</footer>');
