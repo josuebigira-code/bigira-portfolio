@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Git and GitHub | Bigira Josue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap">
+<link rel="stylesheet" href="../style.css"></head>
+<body data-root="../" data-page="docs"><main>
+<h1>Git and GitHub</h1><p><a href="../documentation.html">Back to documentation</a></p><section><h2>Installation and configuration</h2><p>Install Git, then set your identity.</p><pre><code>git --version
+git config --global user.name "Bigira Josue"
+git config --global user.email "josuebigira@gmail.com"</code></pre><div class="ph">[Placeholder: screenshot]</div></section><section><h2>GitHub account and SSH key</h2><p>Account: <a href="https://github.com/josuebigira-code">josuebigira-code</a>. Generate a key, add the public key in GitHub Settings, then test.</p><pre><code>ssh-keygen -t ed25519 -C "josuebigira@gmail.com"
+cat ~/.ssh/id_ed25519.pub
+ssh -T git@github.com</code></pre><div class="ph">[Placeholder: screenshot]</div></section><section><h2>Repository workflow</h2><pre><code>git clone git@github.com:josuebigira-code/REPO.git
+git status
+git add .
+git commit -m "Describe the change"
+git push</code></pre><p><code>clone</code> copies a repository; <code>add</code> stages changes; <code>commit</code> saves a snapshot; <code>push</code> uploads it.</p><div class="ph">[Placeholder: screenshot]</div></section><section><h2>Problems and solutions</h2><p>[Describe the problems you met and how you fixed them.]</p></section>
+</main><script src="../script.js"></script></body></html>
