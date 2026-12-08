@@ -3,22 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Home | Bigira Josue</title>
+<meta name="description" content="Bigira Josue — Computer and Software Engineering student at the University of Rwanda, aspiring full-stack developer and pianist based in Kigali, Rwanda.">
+<meta name="theme-color" content="#075b55">
+<title>Bigira Josue | Computer Engineering &amp; Software Development</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-root="" data-page="index">
-<main>
-<div class="hero">
-  <div>
-    <p class="tag">Kigali, Rwanda</p>
-    <h1>BIGIRA JOSUE</h1>
-    <p class="lead"><b>Computer Engineer | Full-Stack Developer</b><br>I am a Year 2 Computer and Software Engineering student at the University of Rwanda. I turn ideas into practical digital tools, and I play the piano.</p>
-    <a class="btn" href="about.html">View My info</a>
-    <a class="btn alt" href="contact.html">Contact Me</a>
-    <ul class="social">
-      <li><a href="https://github.com/josuebigira-code" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.200.7-3.900-1.500-3.900-1.500-.5-1.300-1.300-1.700-1.300-1.700-1-.7.1-.7.1-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.800 1.300 3.400 1 .1-.8.4-1.300.7-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.7.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 12 .5z"/></svg>GitHub</a></li>
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Kigali, Rwanda · Portfolio</p>
+    <h1>BIGIRA <span>JOSUE.</span></h1>
+    <p class="lead"><strong>Computer &amp; Software Engineering Student · Aspiring Full-Stack Developer</strong><br>I am a Year 2 student at the University of Rwanda. I enjoy turning ideas into practical digital tools, exploring technology, and expressing creativity through piano.</p>
+    <div class="hero-actions">
+      <a class="btn" href="about.html">Discover my story <span aria-hidden="true">→</span></a>
+      <a class="btn alt" href="contact.html">Let’s connect</a>
+    </div>
+    <ul class="social" aria-label="Social links">
+      <li><a href="https://github.com/josuebigira-code" target="_blank" rel="noopener">GitHub</a></li>
       <li><a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener">LinkedIn</a></li>
       <li><a href="https://www.instagram.com/_bigira/" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="https://www.tiktok.com/@bigirapianist" target="_blank" rel="noopener">TikTok</a></li>
@@ -26,19 +32,50 @@
       <li><a href="mailto:josuebigira@gmail.com">Email</a></li>
     </ul>
   </div>
-  <div class="photo">
-    <img src="images/big.png" alt="Portrait of Bigira Josue">
+  <div class="photo-wrap">
+    <div class="photo"><img src="images/big.png" alt="Portrait of Bigira Josue" fetchpriority="high"></div>
+    <div class="photo-note">Engineering mind · Creative spirit</div>
   </div>
-</div>
-<section>
-  <h2>Explore iyi site</h2>
+</section>
+
+<section aria-labelledby="intro-title">
+  <div class="section-head"><div><p class="eyebrow">A quick introduction</p><h2 id="intro-title">Curiosity into capability.</h2></div><p>I am building a foundation in engineering and software while learning through practical work, collaboration and creative projects.</p></div>
+  <div class="stats">
+    <div class="stat"><strong>Year 2</strong><span>Computer &amp; Software Engineering</span></div>
+    <div class="stat"><strong>University of Rwanda</strong><span>College of Science and Technology</span></div>
+    <div class="stat"><strong>Kigali, Rwanda</strong><span>Based in Rwanda</span></div>
+  </div>
+</section>
+
+<section aria-labelledby="focus-title">
+  <div class="section-head"><div><p class="eyebrow">What I’m exploring</p><h2 id="focus-title">Areas of focus</h2></div><p>These are my current interests and learning areas—not a claim of mastery. I am continuously developing them through study and practice.</p></div>
   <div class="grid">
-    <a class="card k" href="about.html">About me</a>
-    <a class="card k" href="creative.html">Music and creative work</a>
-    <a class="card k" href="documentation.html">Programme documentation</a>
+    <article class="card"><div class="card-icon">01</div><h3>Software development</h3><p>Full-stack web development, building useful interfaces and understanding how applications work across the stack.</p></article>
+    <article class="card"><div class="card-icon">02</div><h3>Data &amp; databases</h3><p>Exploring how data is collected, organized, stored and used to support practical decisions.</p></article>
+    <article class="card"><div class="card-icon">03</div><h3>Networking</h3><p>Developing knowledge of computer networks, connectivity and Cisco networking concepts.</p></article>
+    <article class="card"><div class="card-icon">04</div><h3>Digital creativity</h3><p>Combining technology with piano, audio production, video editing and graphic design.</p></article>
+    <article class="card"><div class="card-icon">05</div><h3>Communication</h3><p>Practising public speaking, documenting learning and communicating ideas clearly.</p><a class="card-link" href="public-speaking.html">View speaking journal →</a></article>
+    <article class="card"><div class="card-icon">06</div><h3>Learning by doing</h3><p>Using coursework, documentation and hands-on exercises to turn concepts into practical experience.</p><a class="card-link" href="documentation.html">Explore documentation →</a></article>
+  </div>
+</section>
+
+<section class="split" aria-labelledby="experience-title">
+  <div class="panel"><p class="eyebrow">Beyond the classroom</p><h2 id="experience-title">Experience and initiative.</h2><p>Alongside my studies, I have contributed to data collection and social media activities.</p><a class="btn alt" href="about.html">More about me →</a></div>
+  <div class="timeline">
+    <article><h3>Data Collector</h3><p>Vanguard Economics Rwanda — data collection experience.</p></article>
+    <article><h3>Social Media Management</h3><p>Education Updates Rwanda and Gisubizo Ministry Bugesera.</p></article>
+    <article><h3>Creative practice</h3><p>Piano, audio production, video editing and graphic design.</p></article>
+  </div>
+</section>
+
+<section aria-labelledby="next-title">
+  <div class="section-head"><div><p class="eyebrow">Explore further</p><h2 id="next-title">Get to know my work.</h2></div></div>
+  <div class="grid">
+    <a class="card k" href="about.html"><div class="card-icon">↗</div><h3>About me</h3><p>My background, interests, education and experience.</p><span class="card-link">Read my story →</span></a>
+    <a class="card k" href="documentation.html"><div class="card-icon">⌘</div><h3>Learning documentation</h3><p>Coursework and practical learning records.</p><span class="card-link">View documentation →</span></a>
+    <a class="card k" href="contact.html"><div class="card-icon">✉</div><h3>Contact</h3><p>Have an opportunity, question or idea to discuss?</p><span class="card-link">Start a conversation →</span></a>
   </div>
 </section>
 </main>
 <script src="script.js"></script>
-</body>
-</html>
+</body></html>
